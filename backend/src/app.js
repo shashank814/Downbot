@@ -11,9 +11,14 @@ import cors from "cors";
 const app = express();
 
 
+const allowedOrigins = [
+  "https://downbot-frontend.vercel.app",
+  "https://downbot-two.vercel.app",
+];
+
 app.use(
   cors({
-    origin: "https://downbot-frontend.vercel.app",
+    origin: allowedOrigins,
     credentials: true,
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
