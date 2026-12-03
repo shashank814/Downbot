@@ -1,4 +1,8 @@
-const BASE_URL = '/api/v1/conversation';
+// const BASE_URL = '/api/v1/conversation';
+
+const API_URL = import.meta.env.VITE_API_URL || '';
+
+const BASE_URL = `${API_URL}/api/v1/conversation`;
 
 export class ConversationApiError extends Error {
   constructor(message, status = null) {

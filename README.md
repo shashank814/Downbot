@@ -134,3 +134,11 @@ setting automatically. All colors are semantic tokens in
 query, so components never hard-code colors.
 
 See [backend API documentation](./backend/README.md) for all request/response examples.
+
+
+
+
+
+
+<!-- backend -->
+"start": "node --env-file=.env src/server.js",
